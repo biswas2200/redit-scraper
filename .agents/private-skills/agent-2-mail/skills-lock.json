@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "skills": {
+    "senior-security": {
+      "source": "alirezarezvani/claude-skills",
+      "sourceType": "github",
+      "skillPath": "engineering-team/skills/senior-security/SKILL.md",
+      "computedHash": "cd29418065d152af78327fa67c624322ecbd6ccdb3b5b12be96c287d1e7175df"
+    }
+  }
+}

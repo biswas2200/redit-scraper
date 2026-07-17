@@ -1,0 +1,11 @@
+{
+  "entries": [
+    {
+      "path": ".agents/private-skills/agent-2-mail",
+      "label": "🔒 AGENT-2 (MAIL) EXCLUSIVE",
+      "description": "Private skills restricted to Agent 2 (mail). Other agents must NOT load or reference these skills.",
+      "restrict_to": "agent-2-mail"
+    }
+  ],
+  "exclude": []
+}
